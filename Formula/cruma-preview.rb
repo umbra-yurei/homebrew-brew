@@ -6,7 +6,7 @@ class CrumaPreview < Formula
   on_linux do
     on_arm do
       url "https://files.cruma.io/files/tunnel-agent/v1.0.27/aarch64-unknown-linux-gnu/cruma"
-      sha256 "f0f616ab72285823e882a3e1d267e9bf12a758e729b934ddf0eeaac2cebc7cff"
+      sha256 "34b284926688e1f582182182ee61eae44602a5f63c3e431cda9eae1af085308d"
     end
     on_intel do
       url "https://files.cruma.io/files/tunnel-agent/v1.0.27/x86_64-unknown-linux-gnu/cruma"
