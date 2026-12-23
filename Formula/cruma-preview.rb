@@ -1,16 +1,16 @@
 class CrumaPreview < Formula
   desc "Cruma tunnel agent (preview)"
   homepage "https://cruma.io"
-  version "1.0.34"
+  version "1.0.37"
 
   on_linux do
     on_arm do
-      url "https://files.cruma.io/files/tunnel-agent/v1.0.34/aarch64-unknown-linux-gnu/cruma"
-      sha256 "cbe0c3cb23fa92481782f1f3a37f7965dc15aca88516f797d59bc8cb8fde445d"
+      url "https://files.cruma.io/files/tunnel-agent/v1.0.37/aarch64-unknown-linux-gnu/cruma"
+      sha256 "b0ab6e13b4c56f0b92684ba8fb2b3c2c62345d78cbd20d551d8f40e52ac737d1"
     end
     on_intel do
-      url "https://files.cruma.io/files/tunnel-agent/v1.0.34/x86_64-unknown-linux-gnu/cruma"
-      sha256 "04de5fbaf8a7fea88e3e31a83b63fa3a71500abc679faece3f5b48ef7594dc1e"
+      url "https://files.cruma.io/files/tunnel-agent/v1.0.37/x86_64-unknown-linux-gnu/cruma"
+      sha256 "1cb94f7f54f231bc16f9c44c81c7f1a263e66460b3f9bf5b38068e1fce6dc0cb"
     end
   end
 
