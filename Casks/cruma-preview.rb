@@ -1,6 +1,6 @@
 cask "cruma-preview" do
-  version "1.0.41"
-  sha256 "a610891f09554cf087d360b2c585d28b9370fad18a47571cec7e8a7f996737a3"
+  version "1.0.43"
+  sha256 "3fd5fb158d8fd4cb6a5b855af5b637a195b90d9d631b6a7075d70abc9df4d89d"
 
   url "https://files.cruma.io/files/tunnel-agent/v#{version}/aarch64-apple-darwin/cruma-preview.dmg"
   name "Cruma Preview"
