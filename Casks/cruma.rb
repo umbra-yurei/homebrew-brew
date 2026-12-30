@@ -1,6 +1,6 @@
 cask "cruma" do
-  version "1.0.48"
-  sha256 "5cf6da21852d79a58a49c014dd2f23de71ddf11ce17f043a99f1f3da1a7bedf2"
+  version "1.0.49"
+  sha256 "6b4d42751264b95bdfe7a133cd9bb965d2715be2054beb5c9086c8f8472e8828"
 
   url "https://files.cruma.io/files/tunnel-agent/v#{version}/aarch64-apple-darwin/cruma.dmg"
   name "Cruma"
